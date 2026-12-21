@@ -33,9 +33,9 @@ I build clean, fast and practical digital products — websites and native Andro
 
 ---
 
-## 🔒 A Note on My Repositories
+## 🌟 My Work
 
-Most of my work repositories are **private**, as they contain client projects. Access can be given on request.
+👉 **[View my work showcase](https://github.com/azharmahtabbd/portfolio-showcase)** — websites & Android apps, with screenshots and features.
 
 ---
 
