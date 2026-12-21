@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Azhar Mahtab
 
-### 💻 Web & Android App Developer from Bangladesh 🇧🇩
+### 💻 Web Developer & Android App Developer from Bangladesh 🇧🇩
 
-I build clean, fast and practical digital products — from custom WordPress themes and client demo websites to native Android apps.
+I build clean, fast and practical digital products — websites and native Android apps.
 
 ---
 
@@ -27,10 +27,9 @@ I build clean, fast and practical digital products — from custom WordPress the
 
 ## 🚀 What I Build
 
-- 🎨 **WordPress Themes & Plugins** — custom themes, core plugins and client-ready websites
-- 🌐 **Demo Websites** — polished demo sites for clients and businesses
+- 🌐 **Websites** — modern, responsive websites with React, Next.js and Vue
+- 🎨 **WordPress Development** — custom themes, plugins and client-ready websites
 - 📱 **Android Apps** — native apps with Kotlin & Jetpack Compose
-- ⚙️ **Web Apps** — modern front-ends with React, Next.js and Vue
 
 ---
 
